@@ -3,6 +3,10 @@
 **A skill that tests whether an AI agent can actually use your website — and writes the
 spec that fixes it if it can't.**
 
+**Version:** v0.2.2 · **License:** MIT
+**Agents:** start with [`SKILL.md`](SKILL.md) — the method. [`AGENTS.md`](AGENTS.md) is the map, [`llms.txt`](llms.txt) indexes everything.
+**Humans:** the [wiki](https://github.com/terramike/agent-friendliness-audit/wiki) (source in [`docs/`](docs/)) — Quickstart, the method on one page, case studies, FAQ.
+
 Humans see a page. Agents see state, names, and signals — or their absence. This skill
 runs a live drive test (arrive from a link, set state from documented data, observe,
 finish, verify), reports the task outcome first with scores as a diagnostic, and hands

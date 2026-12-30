@@ -1,0 +1,31 @@
+# Agent-Friendliness Audit
+
+> A skill that tests whether an AI agent can actually use a website —
+> a live drive test (arrive, set, see, finish, verify), an
+> outcome-first verdict with evidence, the smallest builder spec that
+> passes the task test, and a receipt-verified field test after the
+> fix ships. Proven live on SpectralBreak and JumbieArt. MIT.
+
+## Start here
+
+- [SKILL.md](SKILL.md): the method — the five questions, the five phases, the rules
+- [AGENTS.md](AGENTS.md): the map and the non-negotiables for agent operators
+- [README.md](README.md): why this exists, install, version history
+
+## Templates
+
+- [Audit report template](templates/AUDIT-REPORT-TEMPLATE.md): task outcome first, scores as diagnostic, evidence verbatim and redacted
+- [Builder spec template](templates/SPEC-TEMPLATE.md): smallest-fix P0 ladder, share-safety list, acceptance test with a false-pass failure case
+
+## Docs
+
+- [Quickstart](docs/Quickstart.md): run your first audit in four steps
+- [The Method](docs/The-Method.md): the whole method on one page
+- [Case Studies](docs/Case-Studies.md): SpectralBreak (spec → build → two verified runs) and JumbieArt (discovery vs navigation)
+- [FAQ](docs/FAQ.md): short answers
+
+## Validation
+
+- [v0.2 paper cases](validation/v0.2-paper-cases.md): the revised method walked through three cases — a public lookup that passes, a private brief that stops at approval, a stale-artifact export that gets rejected
+- [CHANGELOG.md](CHANGELOG.md): version history
+- [LICENSE](LICENSE): MIT
